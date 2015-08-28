@@ -1,3 +1,3 @@
 Welcome to the OPC wiki!
 
-I am still in the process of publishing the Gem and required documentation, the Gem itself is tested and functioning, the rest of the repo will be published and configured by 8/27/15
+Welcome to the knife-oracle_public_cloud wiki! This is one gem in a suite of 3, knife-oracle_public_cloud, OPC, and oracle_public_cloud_client. OPC is the base API gem, if you are writing native Ruby code you will want to call its classes and methods, which are documented. the oracle_public_cloud_client is a command line client that can be used to fully manage the Oracle public cloud leveraging the functions in this gem. 
