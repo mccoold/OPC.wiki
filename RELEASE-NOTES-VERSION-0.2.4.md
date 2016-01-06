@@ -1,0 +1,1 @@
+This version supports the Oracle SOACS, the new functionality is built into the jcs methods
